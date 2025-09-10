@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "parsing syharikov", "parsing syharikov.csproj", "{BEF59A23-5DA0-49CD-A296-4CC12BC9B47E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BEF59A23-5DA0-49CD-A296-4CC12BC9B47E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEF59A23-5DA0-49CD-A296-4CC12BC9B47E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEF59A23-5DA0-49CD-A296-4CC12BC9B47E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEF59A23-5DA0-49CD-A296-4CC12BC9B47E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {47B75D24-FA42-4719-AE00-CCEA5301D497}
+	EndGlobalSection
+EndGlobal
